@@ -31,6 +31,10 @@ Welcome to my GitHub profile! Here you can find a bit about me, my skills, and h
 ![Apache Airflow](https://img.shields.io/badge/-Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![DVC](https://img.shields.io/badge/-DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white)
 
+<!-- Robotics & Embodied AI -->
+![ROS 2](https://img.shields.io/badge/-ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
+![VLA](https://img.shields.io/badge/-VLA%20%28Vision--Language--Action%29-6E40C9?style=flat-square)
+
 <!-- Frontend & Mobile -->
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Ionic](https://img.shields.io/badge/-Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
