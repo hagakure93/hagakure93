@@ -58,7 +58,7 @@ Welcome to my GitHub profile! Here you can find a bit about me, my skills, and h
 
 - **AI Engineer — Generative AI & Machine Learning**
 - Retrieval-Augmented Generation (RAG) systems
-- AI testing and evaluation
+- Experience evaluating AI models, LLMs, and RAG systems
 - Clean Architecture and software design best practices
 - Development best practices (testing, CI/CD, and code review)
 - Workflow with Claude Code and code-oriented agents, leveraging compound engineering for agent orchestration
