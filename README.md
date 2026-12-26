@@ -71,9 +71,9 @@ Welcome to my GitHub profile! Here you can find a bit about me, my skills, and h
 
 ## 📚 Evals4all
 
-[Evals4all](https://github.com/hagakure93/evals4all) is my free, Spanish-language course on evaluating LLM, RAG and agent systems, written under the pen name **Hagakure**.
+[Evals4all](https://github.com/hagakure93/evals4all) is a free platform to learn how to evaluate LLM, RAG and agent systems hands-on, with simulated examples. I write it under the pen name **Hagakure**.
 
-If you would like to support it, this is the **only** donation address (Bitcoin). It is also shown on the support page of the course: before sending, check that both match.
+If you would like to support it, this is the **only** donation address (Bitcoin). It is also shown on the support page of the platform: before sending, check that both match.
 
 ```
 bc1q92snghx7nvqzdepgmyrh4zvrqukenpv2pgzlvt
